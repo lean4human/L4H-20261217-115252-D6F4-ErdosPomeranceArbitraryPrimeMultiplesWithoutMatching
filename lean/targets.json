@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-115252-D6F4-ErdosPomeranceArbitraryPrimeMultiplesWithoutMatching",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8ca7b864c5aa3a918adc7177089eba89393b72167b3f2ba44af7e3673d7c9be2",
+      "source": {
+        "revision": "470b96a1f87e601226494d3b592e2327442b4ea1",
+        "path": "README.md",
+        "sha256": "3d42b9cc9e41bc70da2c76bd8f404d8302c178dcdf1b92eb079693928a7ebd8e",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 6 (Other Problems), printed p. 160 (PDF p. 14), “Related to these questions” paragraph, sentence beginning “The same question can be asked”, immediately after the upper-half-primes question and its smallest-constant follow-up.",
+        "prior_credit": "Paul Erdős and Carl Pomerance posed this existence question in their 1980 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a positive integer $C$ such that for every finite nonempty set $P$ of primes with largest prime $q=\\max P$ and every positive integer $m$, the half-open interval $(m,m+Cq]$ contains at least $|P|$ distinct positive integers divisible by at least one prime in $P$?\n\n$$\\left|\\left\\{a\\in\\mathbb{N}\\ \\middle|\\ m<a\\le m+Cq,\\ \\exists p\\in P,\\ p\\mid a\\right\\}\\right|\\ge |P|.$$",
+          "title": "Distinct multiples of an arbitrary finite set of primes in intervals scaled by its largest prime",
+          "value": "The formal statement asks whether the largest prime alone sets a sufficient length scale to guarantee enough distinct multiples for every finite prime set and every starting point. A proof or a disproof settles the existence question."
+        },
+        "zh": {
+          "statement": "是否存在正整数 $C$，使得对每个非空有限素数集合 $P$，记其最大素数为 $q=\\max P$，则对每个正整数 $m$，半开区间 $(m,m+Cq]$ 中都至少有 $|P|$ 个互不相同的正整数，每个都能被 $P$ 中至少一个素数整除？\n\n$$\\left|\\left\\{a\\in\\mathbb{N}\\ \\middle|\\ m<a\\le m+Cq,\\ \\exists p\\in P,\\ p\\mid a\\right\\}\\right|\\ge |P|.$$",
+          "title": "任意有限素数集在按最大素数定长的区间内的互异倍数",
+          "value": "固定命题询问是否只需按最大素数确定区间长度，就能对任意有限素数集合和任意起点保证足够多的互异倍数。证明或否证该命题即可回答存在性问题。"
+        }
+      }
+    }
+  }
 }
